@@ -1,9 +1,13 @@
 {application, sqlite3,
  [
   {description, "SQLite3 Interface"},
-  {vsn, "1.1.5"},
+  {vsn, "1.1.15"},
   {modules, []},
   {registered, []},
   {applications, [kernel, stdlib]},
-  {env, []}
- ]}.
+  {env, []},
+
+  %% hex.pm packaging:
+  {files, ["src/", "include/", "c_src/sqlite3_drv.c", "c_src/sqlite3_drv.h", "sqlite3_amalgamation/shell.c", "sqlite3_amalgamation/sqlite3.c", "sqlite3_amalgamation/sqlite3.h", "sqlite3_amalgamation/sqlite3ext.h", "rebar.config", "rebar.config.script", "README.md", "LICENSE"]},
+  {licenses, ["EPL 1.1"]},
+  {links, [{"Github", "https://github.com/processone/erlang-sqlite3"}]}]}.
